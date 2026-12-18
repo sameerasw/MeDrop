@@ -108,7 +108,7 @@ object DynamicShortcutManager {
         return IconCompat.createWithResource(context, defaultIconRes)
     }
 
-    private fun getCircularBitmap(bitmap: Bitmap): Bitmap {
+    internal fun getCircularBitmap(bitmap: Bitmap): Bitmap {
         val size = minOf(bitmap.width, bitmap.height)
         val output = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(output)

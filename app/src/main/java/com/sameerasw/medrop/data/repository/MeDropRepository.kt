@@ -37,6 +37,18 @@ class MeDropRepository(context: Context) {
         prefs.edit().putBoolean(KEY_DEVELOPER_MODE_ENABLED, enabled).apply()
     }
 
+    fun isIslandIconShown(): Boolean = prefs.getBoolean(KEY_ISLAND_SHOW_ICON, true)
+
+    fun setIslandIconShown(shown: Boolean) {
+        prefs.edit().putBoolean(KEY_ISLAND_SHOW_ICON, shown).apply()
+    }
+
+    fun registerChangeListener(listener: SharedPreferences.OnSharedPreferenceChangeListener) =
+        prefs.registerOnSharedPreferenceChangeListener(listener)
+
+    fun unregisterChangeListener(listener: SharedPreferences.OnSharedPreferenceChangeListener) =
+        prefs.unregisterOnSharedPreferenceChangeListener(listener)
+
     fun isTileAdded(): Boolean = prefs.getBoolean(KEY_TILE_ADDED, false)
 
     fun setTileAdded(added: Boolean) {
@@ -51,5 +63,6 @@ class MeDropRepository(context: Context) {
         const val KEY_BLUR_ENABLED = "blur_enabled"
         const val KEY_DEVELOPER_MODE_ENABLED = "developer_mode_enabled"
         const val KEY_TILE_ADDED = "tile_added"
+        const val KEY_ISLAND_SHOW_ICON = "island_show_icon"
     }
 }

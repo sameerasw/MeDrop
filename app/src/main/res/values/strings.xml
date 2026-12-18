@@ -135,4 +135,7 @@
     <string name="feat_medrop_add_tile_title">Quick Settings Tile</string>
     <string name="feat_medrop_add_tile_desc">Add the MeDrop tile to your Quick Settings panel for one-tap sharing</string>
     <string name="feat_medrop_tile_added">Added to Quick Settings</string>
+    <string name="island_provider_description">Share your primary profile from the island</string>
+    <string name="island_tap_to_share">Tap to share</string>
+    <string name="island_show_icon">Show icon in island</string>
 </resources>

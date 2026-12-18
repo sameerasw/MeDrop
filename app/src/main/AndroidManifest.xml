@@ -108,6 +108,23 @@
         </service>
 
         <service
+            android:name=".island.MeDropIslandService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.sameerasw.island.PROVIDER" />
+            </intent-filter>
+            <meta-data
+                android:name="com.sameerasw.island.provider.label"
+                android:value="@string/app_name" />
+            <meta-data
+                android:name="com.sameerasw.island.provider.description"
+                android:value="@string/island_provider_description" />
+            <meta-data
+                android:name="com.sameerasw.island.provider.priority"
+                android:value="100" />
+        </service>
+
+        <service
             android:name=".services.MeDropWearableListenerService"
             android:exported="true">
             <intent-filter>
